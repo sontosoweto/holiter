@@ -1,0 +1,17 @@
+{
+  "name": "@holiter/contracts",
+  "version": "0.0.1",
+  "description": "Stellar escrow smart contract layer",
+  "license": "MIT",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^12.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

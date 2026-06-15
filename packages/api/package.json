@@ -1,0 +1,21 @@
+{
+  "name": "@holiter/api",
+  "version": "0.0.1",
+  "description": "HOLITER REST API — deal metadata, user profiles, Stellar webhooks",
+  "license": "MIT",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.43.0",
+    "express": "^4.19.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
